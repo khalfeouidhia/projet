@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Club robotique</title>
+    <link rel="icon" type="image/png" href="logo.png">
+    <link rel="stylesheet" href="v1.css">
+</head>
+<body>
+    <header class="site-header">
+
+        <div class="container header-container">
+
+
+            <a href="#accueil" class="brand-logo" title="Accueil Club Robotique">
+                <img src="logo.png" alt="Logo Club Robotique" class="brand-logo-icon">
+                <span class="brand-logo-text">
+          <b class="brand-text-club">CLUB</b>
+          <strong class="brand-text-robotique">ROBOTIQUE</strong>
+        </span>
+      </a>
+
+      <nav class="nav-menu" aria-label="Navigation principale">
+        <a href="#accueil" class="nav-link">ACCUEIL</a>
+        <a href="#projets" class="nav-link">PROJETS</a>
+        <a href="#evenements" class="nav-link">ÉVÉNEMENTS</a>
+        <a href="#membres" class="nav-link">MEMBRES</a>
+        <a href="#contact" class="nav-link">CONTACT</a>
+      </nav>
+    </div>
+    </header>
+
+    <main>
+        <section id="accueil" class="hero">
+            <div class="container">
+                <div class="hero-content clearfix">
+                    <div class="hero-text">
+                        <h1>Bienvenue au Club Robotique</h1>
+                        <p>Concevoir, programmer et construire les robots de demain ensemble.</p>
+                        <a href="#projets" class="btn">Voir nos projets</a>
+                    </div>
+                    <div class="hero-image">
+                        <img src="robots.jpg" alt="Robots du club">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="projets" class="section">
+            <div class="container">
+                <h2 class="section-title">Nos Projets</h2>
+                <div class="cards clearfix">
+                    <article class="card">
+                        <img src="bras.jpg" alt="Bras robotique">
+                        <h3>Bras Robotique</h3>
+                        <p>Bras articulé commandé par microcontrôleur pour saisir des objets avec précision.</p>
+                    </article>
+                    <article class="card">
+                        <img src="drone.png" alt="Drone autonome">
+                        <h3>Drone Autonome</h3>
+                        <p>Quadricoptère équipé de capteurs pour la navigation et la cartographie.</p>
+                    </article>
+                    <article class="card">
+                        <img src="robots.jpg" alt="Robot suiveur de ligne">
+                        <h3>Robot Suiveur</h3>
+                        <p>Robot mobile rapide capable de suivre un circuit grâce à des capteurs infrarouges.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="evenements" class="section section-alt">
+            <div class="container">
+                <h2 class="section-title">Événements</h2>
+                <table class="events-table">
+                    <tr>
+                        <td class="event-date">15 Décembre</td>
+                        <td class="event-name">Atelier Initiation Arduino</td>
+                        <td class="event-place">Salle B12 - 14h00</td>
+                    </tr>
+                    <tr>
+                        <td class="event-date">20 Janvier</td>
+                        <td class="event-name">Compétition Robots Suiveurs</td>
+                        <td class="event-place">Hall Principal - 09h30</td>
+                    </tr>
+                    <tr>
+                        <td class="event-date">10 Février</td>
+                        <td class="event-name">Journée Portes Ouvertes</td>
+                        <td class="event-place">Campus ISET - 10h00</td>
+                    </tr>
+                </table>
+            </div>
+        </section>
+
+        <section id="membres" class="section">
+            <div class="container">
+                <h2 class="section-title">infos du club</h2>
+                <div class="members clearfix">
+                    <div class="club-card">
+                        <img src="iset.png" alt="emplacement">
+                        <h3>iset kelibia</h3>
+                        <p>notre emplacement</p>
+                    </div>
+                    <div class="club-card">
+                        <img src="logo.png" alt="Notre club">
+                        <h3>Club robotique</h3>
+                        <p>Notre Club</p>
+                    </div>
+                    <div class="club-card">
+                        <img src="image.png" alt="Responsable Mécanique">
+                        <h3>Notre equipe</h3>
+                        <p>equipe du club</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="section section-alt">
+            <div class="container">
+                <h2 class="section-title">Contact</h2>
+                <div class="contact-box clearfix">
+                    <div class="contact-info">
+                        <h3>Rejoignez-nous</h3>
+                        <p>Email : club.robotique@iset.tn</p>
+                        <p>Atelier : Bâtiment B, Salle 12</p>
+                        <p class="social-line">
+                            <img src="insta.png" alt="Instagram" class="social-icon">
+                            <span>@club_robotique_iset</span>
+                        </p>
+                    </div>
+                    <form class="contact-form">
+                        <label for="nom">Nom</label>
+                        <input type="text" id="nom" name="nom" placeholder="Votre nom">
+
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" placeholder="Votre email">
+
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" rows="4" placeholder="Votre message"></textarea>
+
+                        <button type="submit" class="btn">Envoyer</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <p>&copy; 2026 Club Robotique - Tous droits réservés</p>
+        </div>
+    </footer>
+</body>
+</html>
