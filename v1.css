@@ -282,3 +282,10 @@ img {
         border-color: #344050;
     }
 }
+@media (pointer: coarse) {
+    .nav-link,
+    .btn {
+        padding: 0.8rem 1.2rem;
+        min-height: 44px;
+    }
+}
