@@ -262,3 +262,23 @@ img {
         margin: 0 2%;
     }
 }
+@media (prefers-color-scheme: dark) {
+    body {
+        background: #12161c;
+        color: #e6e9ef;
+    }
+    .hero,
+    .section-alt {
+        background: #1b222c;
+    }
+    .hero-text h1,
+    .section-title {
+        color: #fff;
+    }
+    .card,
+    .club-card,
+    .events-table {
+        background: #202833;
+        border-color: #344050;
+    }
+}
