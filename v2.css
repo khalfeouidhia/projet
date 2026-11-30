@@ -1,0 +1,286 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.5;
+    color: #222;
+    background: #fff;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+.container {
+    width: 90%;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.site-header {
+    background: #1a2530;
+    padding: 0.8rem 0;
+    position: sticky;
+    top: 0;
+}
+
+.header-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.6rem;
+}
+
+.brand-logo {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    text-decoration: none;
+    color: #fff;
+}
+
+.brand-logo-icon {
+    width: 36px;
+}
+
+.brand-text-robotique {
+    color: #3498db;
+}
+
+.nav-menu {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.8rem;
+}
+
+.nav-link {
+    color: #fff;
+    text-decoration: none;
+    padding: 0.4rem 0.6rem;
+    font-size: 0.85rem;
+    font-weight: bold;
+}
+
+.hero,
+.section-alt {
+    background: #f4f6f8;
+}
+
+.hero,
+.section {
+    padding: clamp(1.5rem, 4vw, 3rem) 0;
+}
+
+.hero-content {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.hero-text h1 {
+    font-size: clamp(1.5rem, 4vw, 2.1rem);
+    color: #1a2530;
+    margin-bottom: 0.8rem;
+}
+
+.hero-text p {
+    margin-bottom: 1rem;
+}
+
+.section-title {
+    text-align: center;
+    font-size: clamp(1.3rem, 3vw, 1.7rem);
+    color: #1a2530;
+    margin-bottom: 1.5rem;
+}
+
+.btn {
+    display: inline-block;
+    background: #3498db;
+    color: #fff;
+    text-decoration: none;
+    padding: 0.6rem 1.2rem;
+    border: none;
+    border-radius: 4px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.cards,
+.members {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1.2rem;
+}
+
+.card,
+.club-card {
+    flex: 1 1 100%;
+    background: #fff;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    padding: 0.75rem;
+}
+
+.card img {
+    width: 100%;
+    height: 160px;
+    object-fit: cover;
+    margin-bottom: 0.6rem;
+}
+
+.club-card {
+    text-align: center;
+    padding: 0.65rem;
+    font-size: 0.85rem;
+}
+
+.club-card h3 {
+    font-size: 0.95rem;
+}
+
+.club-card img {
+    width: 55px;
+    height: 55px;
+    object-fit: cover;
+    border-radius: 50%;
+    margin: 0 auto 0.4rem;
+}
+
+.events-table {
+    width: 100%;
+    border-collapse: collapse;
+    background: #fff;
+    border: 1px solid #ddd;
+}
+
+.events-table tr {
+    border-bottom: 1px solid #ddd;
+}
+
+.events-table td {
+    padding: 0.7rem;
+}
+
+.event-date {
+    font-weight: bold;
+    color: #3498db;
+}
+
+.event-place {
+    text-align: right;
+}
+
+.contact-box {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.social-line {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    margin-top: 0.5rem;
+}
+
+.social-icon {
+    width: 20px;
+}
+
+.contact-form label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 0.25rem;
+}
+
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    padding: 0.5rem;
+    margin-bottom: 0.8rem;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+.site-footer {
+    background: #1a2530;
+    color: #fff;
+    text-align: center;
+    padding: 1rem 0;
+    font-size: 0.9rem;
+}
+
+@media (min-width: 600px) {
+    .card,
+    .club-card {
+        flex: 1 1 45%;
+    }
+    .contact-box {
+        flex-direction: row;
+        justify-content: space-between;
+    }
+    .contact-info {
+        flex: 1;
+    }
+    .contact-form {
+        flex: 1.2;
+    }
+}
+
+@media (min-width: 900px) {
+    .header-container {
+        flex-direction: row;
+        justify-content: space-between;
+    }
+    .hero-content {
+        flex-direction: row;
+        align-items: center;
+        justify-content: space-between;
+    }
+    .hero-text,
+    .hero-image {
+        flex: 1;
+    }
+    .card,
+    .club-card {
+        flex: 1 1 30%;
+    }
+}
+
+@media (prefers-color-scheme: dark) {
+    body {
+        background: #12161c;
+        color: #e6e9ef;
+    }
+    .hero,
+    .section-alt {
+        background: #1b222c;
+    }
+    .hero-text h1,
+    .section-title {
+        color: #fff;
+    }
+    .card,
+    .club-card,
+    .events-table {
+        background: #202833;
+        border-color: #344050;
+    }
+}
+
+@media (pointer: coarse) {
+    .nav-link,
+    .btn {
+        padding: 0.8rem 1.2rem;
+        min-height: 44px;
+    }
+}
