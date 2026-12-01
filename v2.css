@@ -280,3 +280,94 @@ img {
         min-height: 44px;
     }
 }
+
+.header-container {
+    position: relative;
+}
+
+.header-actions {
+    display: flex;
+    gap: 0.5rem;
+    position: absolute;
+    right: 0;
+    top: 0;
+}
+
+.burger-btn,
+.theme-btn {
+    background: #000;
+    color: #fff;
+    border: 2px solid #555;
+    border-radius: 10px;
+    padding: 0.3rem 0.6rem;
+    font-size: 1rem;
+    cursor: pointer;
+}
+
+.nav-menu {
+    display: none;
+}
+
+.nav-menu.is-open {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    text-align: center;
+}
+
+@media (min-width: 900px) {
+    .burger-btn {
+        display: none;
+    }
+    .header-actions {
+        position: static;
+        order: 3;
+    }
+    .nav-menu,
+    .nav-menu.is-open {
+        display: flex;
+        flex-direction: row;
+        width: auto;
+    }
+}
+
+.form-feedback {
+    margin-top: 0.6rem;
+    font-size: 0.9rem;
+    font-weight: bold;
+}
+
+.form-error {
+    color: #e74c3c;
+}
+
+.form-success {
+    color: #2ecc71;
+}
+
+body.light-mode,
+body.light-mode .site-header,
+body.light-mode .site-footer,
+body.light-mode .card,
+body.light-mode .club-card,
+body.light-mode .events-table,
+body.light-mode .contact-form input,
+body.light-mode .contact-form textarea,
+body.light-mode .btn,
+body.light-mode .burger-btn,
+body.light-mode .theme-btn {
+    background: #fff;
+    color: #222;
+}
+
+body.light-mode .hero,
+body.light-mode .section-alt {
+    background: #f4f6f8;
+}
+
+body.light-mode .hero-text h1,
+body.light-mode .section-title,
+body.light-mode .brand-logo,
+body.light-mode .nav-link {
+    color: #1a2530;
+}
