@@ -7,7 +7,7 @@
 body {
     font-family: Arial, sans-serif;
     line-height: 1.5;
-    color: #222;
+    color: #000000;
     background: #fff;
 }
 
@@ -31,7 +31,7 @@ img {
 }
 
 .site-header {
-    background: #1a2530;
+    background: #000000;
     padding: 0.8rem 0;
     position: sticky;
     top: 0;
@@ -90,7 +90,7 @@ img {
 
 .hero-text h1 {
     font-size: clamp(1.5rem, 4vw, 2.1rem);
-    color: #1a2530;
+    color: #050505;
     margin-bottom: 0.8rem;
 }
 
@@ -208,7 +208,7 @@ img {
 }
 
 .site-footer {
-    background: #1a2530;
+    background: #000000;
     color: #fff;
     text-align: center;
     padding: 1rem 0;
@@ -273,12 +273,12 @@ img {
 }
 @media (prefers-color-scheme: dark) {
     body {
-        background: #12161c;
+        background: #080808;
         color: #e6e9ef;
     }
     .hero,
     .section-alt {
-        background: #1b222c;
+        background: #000000;
     }
     .hero-text h1,
     .section-title {
@@ -287,8 +287,8 @@ img {
     .card,
     .club-card,
     .events-table {
-        background: #202833;
-        border-color: #344050;
+        background: #000000;
+        border-color: #000000;
     }
 }
 @media (pointer: coarse) {
