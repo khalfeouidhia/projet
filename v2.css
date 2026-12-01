@@ -7,8 +7,8 @@
 body {
     font-family: Arial, sans-serif;
     line-height: 1.5;
-    color: #222;
-    background: #fff;
+    color: #fff;
+    background: #000;
 }
 
 img {
@@ -24,7 +24,8 @@ img {
 }
 
 .site-header {
-    background: #1a2530;
+    background: #000;
+    border-bottom: 2px solid #555;
     padding: 0.8rem 0;
     position: sticky;
     top: 0;
@@ -63,14 +64,16 @@ img {
 .nav-link {
     color: #fff;
     text-decoration: none;
-    padding: 0.4rem 0.6rem;
+    padding: 0.4rem 0.7rem;
     font-size: 0.85rem;
     font-weight: bold;
+    border: 1px solid #444;
+    border-radius: 10px;
 }
 
 .hero,
 .section-alt {
-    background: #f4f6f8;
+    background: #000;
 }
 
 .hero,
@@ -86,7 +89,7 @@ img {
 
 .hero-text h1 {
     font-size: clamp(1.5rem, 4vw, 2.1rem);
-    color: #1a2530;
+    color: #fff;
     margin-bottom: 0.8rem;
 }
 
@@ -94,21 +97,26 @@ img {
     margin-bottom: 1rem;
 }
 
+.hero-image img {
+    border: 2px solid #555;
+    border-radius: 16px;
+}
+
 .section-title {
     text-align: center;
     font-size: clamp(1.3rem, 3vw, 1.7rem);
-    color: #1a2530;
+    color: #fff;
     margin-bottom: 1.5rem;
 }
 
 .btn {
     display: inline-block;
-    background: #3498db;
+    background: #000;
     color: #fff;
     text-decoration: none;
     padding: 0.6rem 1.2rem;
-    border: none;
-    border-radius: 4px;
+    border: 2px solid #3498db;
+    border-radius: 12px;
     font-weight: bold;
     cursor: pointer;
 }
@@ -124,9 +132,9 @@ img {
 .card,
 .club-card {
     flex: 1 1 100%;
-    background: #fff;
-    border: 1px solid #ddd;
-    border-radius: 6px;
+    background: #000;
+    border: 2px solid #555;
+    border-radius: 16px;
     padding: 0.75rem;
 }
 
@@ -134,6 +142,7 @@ img {
     width: 100%;
     height: 160px;
     object-fit: cover;
+    border-radius: 12px;
     margin-bottom: 0.6rem;
 }
 
@@ -152,22 +161,27 @@ img {
     height: 55px;
     object-fit: cover;
     border-radius: 50%;
+    border: 2px solid #555;
     margin: 0 auto 0.4rem;
 }
 
 .events-table {
     width: 100%;
-    border-collapse: collapse;
-    background: #fff;
-    border: 1px solid #ddd;
-}
-
-.events-table tr {
-    border-bottom: 1px solid #ddd;
+    border-collapse: separate;
+    border-spacing: 0;
+    overflow: hidden;
+    background: #000;
+    border: 2px solid #555;
+    border-radius: 16px;
 }
 
 .events-table td {
     padding: 0.7rem;
+    border-bottom: 1px solid #444;
+}
+
+.events-table tr:last-child td {
+    border-bottom: none;
 }
 
 .event-date {
@@ -207,12 +221,15 @@ img {
     width: 100%;
     padding: 0.5rem;
     margin-bottom: 0.8rem;
-    border: 1px solid #ccc;
-    border-radius: 4px;
+    background: #000;
+    color: #fff;
+    border: 2px solid #555;
+    border-radius: 10px;
 }
 
 .site-footer {
-    background: #1a2530;
+    background: #000;
+    border-top: 2px solid #555;
     color: #fff;
     text-align: center;
     padding: 1rem 0;
@@ -253,27 +270,6 @@ img {
     .card,
     .club-card {
         flex: 1 1 30%;
-    }
-}
-
-@media (prefers-color-scheme: dark) {
-    body {
-        background: #12161c;
-        color: #e6e9ef;
-    }
-    .hero,
-    .section-alt {
-        background: #1b222c;
-    }
-    .hero-text h1,
-    .section-title {
-        color: #fff;
-    }
-    .card,
-    .club-card,
-    .events-table {
-        background: #202833;
-        border-color: #344050;
     }
 }
 
