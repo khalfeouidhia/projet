@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Club robotique</title>
     <link rel="icon" type="image/png" href="logo.png">
-    <link rel="stylesheet" href="v1.css">
+    <link rel="stylesheet" href="v3.css">
 </head>
 <body>
     <header class="site-header">
@@ -20,6 +20,11 @@
           <strong class="brand-text-robotique">ROBOTIQUE</strong>
         </span>
       </a>
+
+      <div class="header-actions">
+        <button type="button" class="theme-btn" aria-label="Changer de thème">☀️</button>
+        <button type="button" class="burger-btn" aria-label="Menu" aria-expanded="false">☰</button>
+      </div>
 
       <nav class="nav-menu" aria-label="Navigation principale">
         <a href="#accueil" class="nav-link">ACCUEIL</a>
@@ -129,7 +134,7 @@
                             <span>@club_robotique_iset</span>
                         </p>
                     </div>
-                    <form class="contact-form">
+                    <form class="contact-form" novalidate>
                         <label for="nom">Nom</label>
                         <input type="text" id="nom" name="nom" placeholder="Votre nom">
 
@@ -140,6 +145,7 @@
                         <textarea id="message" name="message" rows="4" placeholder="Votre message"></textarea>
 
                         <button type="submit" class="btn">Envoyer</button>
+                        <p id="form-feedback" class="form-feedback" aria-live="polite"></p>
                     </form>
                 </div>
             </div>
@@ -151,5 +157,6 @@
             <p>&copy; 2026 Club Robotique - Tous droits réservés</p>
         </div>
     </footer>
+    <script src="shared/js/main.js" defer></script>
 </body>
 </html>
